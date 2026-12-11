@@ -33,8 +33,9 @@ turning raw data into meaningful business insights.
 
 <h2>📊 1. Adventure Works Sales Dashboard</h2>
 
-<img src="https://via.placeholder.com/900x400?text=Adventure+Works+Dashboard" width="800">
+ <img src="./images/adventure-works-dashboard.png" width="100%"> 
 
+ 
 | Layer | Technology |
 |---|---|
 | Data Cleaning | Excel |
