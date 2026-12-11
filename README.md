@@ -26,7 +26,6 @@ turning raw data into meaningful business insights.
 
 ---
 
-## 📂 My Projects
 <hr>
 
 <h2>📊 1. Adventure Works Sales Dashboard</h2>
