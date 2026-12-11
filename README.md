@@ -27,13 +27,89 @@ turning raw data into meaningful business insights.
 ---
 
 ## 📂 My Projects
-K2004-s/High-Cloud-Airlines-Analysis
+<hr>
 
-K2004-s/Credit-Debit-Banking-Analysiss
+<h1>🚀 Featured Projects</h1>
 
-K2004-s/Adventure-Works-Sales-Dashboard
+<h2>📊 1. Adventure Works Sales Dashboard</h2>
 
-K2004-s/Bank-Loan-Analysiss 
+<img src="https://via.placeholder.com/900x400?text=Adventure+Works+Dashboard" width="800">
+
+| Layer | Technology |
+|---|---|
+| Data Cleaning | Excel |
+| Database | SQL |
+| Visualization | Power BI |
+| Dashboard | Tableau |
+| Analytics | KPI Reporting |
+
+**Description:** Interactive sales analytics dashboard tracking revenue, profit, customer behavior and regional performance.
+
+**Live:** Not Available
+
+**Code:** <a href="https://github.com/K2004-s/Adventure-Works-Sales-Analysis">View Repository</a>
+
+<hr>
+
+<h2>🏦 2. Bank Loan Analytics Dashboard</h2>
+
+<img src="images/bank-loan-dashboard.png" width="800">
+
+| Layer | Technology |
+|---|---|
+| Data Cleaning | Excel |
+| Database | SQL |
+| Visualization | Power BI |
+| Dashboard | Tableau |
+| Analytics | Loan & Risk Analysis |
+
+**Description:** Banking loan analytics project analyzing loan funding, collections, interest, verification, delinquency and defaults.
+
+**Live:** Not Available
+
+**Code:** <a href="YOUR_LOAN_REPOSITORY_LINK">View Repository</a>
+
+<hr>
+
+<h2>💳 3. Debit & Credit Banking Dashboard</h2>
+
+<img src="images/debit-credit-dashboard.png" width="800">
+
+| Layer | Technology |
+|---|---|
+| Data Cleaning | Excel |
+| Database | SQL |
+| Visualization | Power BI |
+| Dashboard | Tableau |
+| Analytics | Transaction Analysis |
+
+**Description:** Banking transaction analysis dashboard tracking credit, debit, transaction trends, bank-wise and branch-wise performance.
+
+**Live:** Not Available
+
+**Code:** <a href="YOUR_DEBIT_CREDIT_REPOSITORY_LINK">View Repository</a>
+
+<hr>
+
+<h2>✈️ 4. Flight Delay Analysis Dashboard</h2>
+
+<img src="images/flight-delay-dashboard.png" width="800">
+
+| Layer | Technology |
+|---|---|
+| Data Cleaning | Excel |
+| Database | SQL |
+| Visualization | Power BI |
+| Dashboard | Tableau |
+| Analytics | Flight Delay Analysis |
+
+**Description:** Analyzed flight delays, cancellations, airline performance, departure delays and arrival delays.
+
+**Live:** Not Available
+
+**Code:** <a href="YOUR_FLIGHT_REPOSITORY_LINK">View Repository</a>
+
+<hr>
 
 ### 🏦 Banking Analytics Dashboard
 - Loan Analytics Dashboard
