@@ -2,12 +2,6 @@
 
 # Kartiki Nitin Kshirsagar
 
-### 👩‍💻 Aspiring Data Analyst | Open to Work
-
-<img src="https://img.shields.io/badge/Open_to_Work-Yes-brightgreen?style=for-the-badge">
-
-</div>
-
 ---
 
 ## 👋 About Me
