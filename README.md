@@ -29,11 +29,8 @@ turning raw data into meaningful business insights.
 ## 📂 My Projects
 <hr>
 
-<h1>🚀 Featured Projects</h1>
-
 <h2>📊 1. Adventure Works Sales Dashboard</h2>
 
- <img src="./images/adventure-works-dashboard.png" width="100%"> 
 
  
 | Layer | Technology |
