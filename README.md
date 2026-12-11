@@ -133,7 +133,7 @@ turning raw data into meaningful business insights.
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" height="55"/>
-  <img src="https://skillicons.dev/icons?i=r" height="55"/>
+
 </p>
 
 ### 🗄️ Databases & Analytics
